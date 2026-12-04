@@ -1,0 +1,10 @@
+dist/
+__pycache__/
+*.pyc
+*.log
+config.ini
+token.json
+buttons.json
+state.json
+app.json
+backup/

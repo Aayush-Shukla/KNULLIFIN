@@ -1,0 +1,35 @@
+[server]
+# Your Jellyfin address, reachable from the handheld's wifi
+url = http://192.168.1.10:8096
+username = CHANGE_ME
+password = CHANGE_ME
+
+[library]
+# Library types to show: movies, tvshows, homevideos, musicvideos, mixed
+include = movies,tvshows,homevideos,mixed
+# Show your server's Live TV channels as a "Live TV" folder
+live_tv = yes
+# folders = ONE Jellyfin menu entry with folders inside (Movies, Live TV ...)
+# systems = a separate menu entry per library (use this if folders don't show on your device)
+layout = folders
+
+[playback]
+# transcode = server shrinks video to handheld size (recommended)
+# direct    = play the original file (only for small/low-bitrate files)
+mode = transcode
+max_width = 640
+video_kbps = 1500
+# Optional 3-letter language codes, e.g. eng, jpn. Subtitles get burned in.
+audio_lang =
+subtitle_lang =
+# Live TV: transcode (server shrinks it; needs a decent server) or direct (original stream, lightest on the server)
+live_mode = transcode
+# Live TV picture size and bitrate: smaller = starts faster, less load on the server
+live_width = 480
+live_kbps = 1000
+# Resume where you left off: ask (prompt on screen) / auto / no
+resume = ask
+# Video output: auto picks one this device's mpv supports (sdl, drm or gpu)
+vo = auto
+# Extra mpv options, e.g. --ao=alsa
+mpv_args =
