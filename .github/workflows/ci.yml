@@ -17,5 +17,6 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: bash -n src/userdata/roms/ports/Jellyfin.sh src/userdata/system/jellyfin/play.sh
+      - run: sudo apt-get update && sudo apt-get install -y mpv
       - run: python -m unittest discover -s tests -v
       - run: python scripts/build.py --repo "$GITHUB_REPOSITORY" --out dist
